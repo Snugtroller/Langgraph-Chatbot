@@ -1,0 +1,10 @@
+pydantic
+langchain
+langchain-community
+langchain-core
+langgraph
+python-dotenv
+langchain-groq
+arxiv<3
+wikipedia
+wikipedia
